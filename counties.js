@@ -41,11 +41,7 @@ const counties = (function () {
          : self.namedColours.white
       ),
       chooseContrastingScoreboardColours: (homeColours, awayColourses) => (
-         (!self.isColour(homeColours) && !self.isColourList(homeColours))
-         ? [self.namedColours.cream, self.findFirstColour(awayColourses)]
-         : !self.isColourListList(awayColourses)
-         ? [self.findFirstColour(homeColours), self.namedColours.cream]
-         : self.findMostDifferentColourPair(
+         self.findMostDifferentColourPair(
             homeColours,
             awayColourses.find(
                (awayColours) => self.calcColourDifference(
