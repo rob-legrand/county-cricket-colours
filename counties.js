@@ -213,7 +213,7 @@ const counties = (function () {
             ? (
                self.hasCountyColours(args?.county) > self.hasCountyColours(args.homeCounty)
                ? self.chooseScoreboardColours(
-                  args.county,
+                  args?.county,
                   args.homeCounty
                )[0]
                : self.chooseScoreboardColours(
@@ -221,15 +221,19 @@ const counties = (function () {
                   args?.county
                )[1]
             )
-            : self.hasCountyColours(args?.awayCounty) > self.hasCountyColours(args?.county)
-            ? self.chooseScoreboardColours(
-               args.awayCounty,
-               args?.county
-            )[1]
-            : self.chooseScoreboardColours(
-               args?.county,
-               args?.awayCounty
-            )[0]
+            : typeof args?.awayCounty === 'object'
+            ? (
+               self.hasCountyColours(args.awayCounty) > self.hasCountyColours(args?.county)
+               ? self.chooseScoreboardColours(
+                  args.awayCounty,
+                  args?.county
+               )[1]
+               : self.chooseScoreboardColours(
+                  args?.county,
+                  args.awayCounty
+               )[0]
+            )
+            : self.findFirstColour(self.listScoreboardColours(args?.county))
          );
          newElement.style.color = util.convertToRgb(
             Object.hasOwn(args, 'county')
