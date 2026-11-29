@@ -236,7 +236,7 @@ const counties = (function () {
             : self.findFirstColour(self.listScoreboardColours(args?.county))
          );
          newElement.style.color = util.convertToRgb(
-            Object.hasOwn(args, 'county')
+            typeof args?.county === 'object'
             ? (
                args.colourStyle === 'none'
                ? ''
@@ -247,7 +247,7 @@ const counties = (function () {
             : ''
          );
          newElement.style.backgroundColor = util.convertToRgb(
-            Object.hasOwn(args, 'county')
+            typeof args?.county === 'object'
             ? (
                args.colourStyle === 'none'
                ? ''
@@ -258,7 +258,7 @@ const counties = (function () {
             : ''
          );
          newElement.style.borderColor = util.convertToRgb(
-            Object.hasOwn(args, 'county')
+            typeof args?.county === 'object'
             ? (
                args.colourStyle === 'none'
                ? ''
