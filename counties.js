@@ -101,7 +101,7 @@ const counties = (function () {
             colours?.reduce(
                function (totalRowsSoFar, stripe) {
                   if (Object.hasOwn(stripe, 'colour')) {
-                     newCanvas.getContext('2d').fillStyle = util.convertToRgb(stripe?.colour);
+                     newCanvas.getContext('2d').fillStyle = util.convertToRgb(stripe.colour);
                      newCanvas.getContext('2d').fillRect(
                         0,
                         totalRowsSoFar,
@@ -124,7 +124,7 @@ const counties = (function () {
             colours?.reduce(
                function (totalRowsSoFar, stripe) {
                   if (Object.hasOwn(stripe, 'colour')) {
-                     newCanvas.getContext('2d').fillStyle = util.convertToRgb(stripe?.colour);
+                     newCanvas.getContext('2d').fillStyle = util.convertToRgb(stripe.colour);
                      newCanvas.getContext('2d').fillRect(
                         totalRowsSoFar,
                         0,
