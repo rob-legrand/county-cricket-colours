@@ -323,17 +323,12 @@ const counties = (function () {
             (colourPair) => self.calcColourDifference(...colourPair)
          )
       ),
-      findMostDifferentColourPair: (leftColours, rightColours) => util.crossProduct(
-         self.createColourList(leftColours),
-         self.createColourList(rightColours)
-      ).reduce(
-         (bestPair, newPair) => (
-            (
-               self.calcColourDifference(...newPair)
-               > self.calcColourDifference(...bestPair)
+      findMostDifferentColourPair: (leftColours, rightColours) => (
+         self.findMostDifferentColourPairFromList(
+            util.crossProduct(
+               self.createColourList(leftColours),
+               self.createColourList(rightColours)
             )
-            ? newPair
-            : bestPair
          )
       ),
       findMostDifferentColourPairFromList: (colourPairs) => self.findDifferentEnoughColourPair(
