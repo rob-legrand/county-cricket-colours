@@ -315,6 +315,11 @@ const counties = (function () {
          ? self.findFirstColour(list?.[0])
          : self.namedColours.cream
       ),
+      findMaxColourDifference: (colourPairs) => Math.max(
+         ...colourPairs.map(
+            (colourPair) => self.calcColourDifference(...colourPair)
+         )
+      ),
       findMostDifferentColourPair: (leftColours, rightColours) => util.crossProduct(
          self.createColourList(leftColours),
          self.createColourList(rightColours)
