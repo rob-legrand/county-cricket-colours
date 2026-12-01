@@ -308,6 +308,9 @@ const counties = (function () {
          // Otherwise, no recursion is required.
          : oldThing
       ),
+      findDifferentEnoughColourPair: (colourPairs, maxColourDifference) => colourPairs.find(
+         (colourPair) => self.calcColourDifference(...colourPair) >= maxColourDifference
+      ),
       findFirstColour: (list) => (
          self.isColour(list)
          ? list
