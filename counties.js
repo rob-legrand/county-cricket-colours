@@ -336,6 +336,10 @@ const counties = (function () {
             : bestPair
          )
       ),
+      findMostDifferentColourPairFromList: (colourPairs) => self.findDifferentEnoughColourPair(
+         colourPairs,
+         self.findMaxColourDifference(colourPairs)
+      ),
       flipLightness: (colour) => colour.map(
          (colourLevel) => colourLevel + 255 - Math.max(...colour) - Math.min(...colour)
       ),
