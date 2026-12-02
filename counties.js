@@ -272,7 +272,7 @@ const counties = (function () {
             )
             : ''
          );
-         if (typeof args?.tooltip === 'string') {
+         if (Object.hasOwn(args, 'tooltip')) {
             newElement.setAttribute('title', args.tooltip);
          } else if (typeof args?.tooltipType === 'string') {
             newElement.setAttribute(
