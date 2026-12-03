@@ -143,7 +143,7 @@ const counties = (function () {
                )
             );
          }
-         if (typeof args?.tooltip === 'string') {
+         if (Object.hasOwn(args, 'tooltip')) {
             newCanvas.setAttribute('title', args.tooltip);
          } else if (typeof args?.tooltipType === 'string') {
             newCanvas.setAttribute(
