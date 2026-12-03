@@ -2354,7 +2354,11 @@ const countiesInfo = [
          {rows: 4, colour: clkGreen}
       ],
       backgroundColour: clkGreen,
-      borderColour: clkBlack
+      borderColour: clkBlack,
+      scoreboardColours: [
+         clkGreen,
+         clkBlack
+      ]
    },
    {
       countyName: 'Fife',
