@@ -29,11 +29,11 @@ const counties = (function () {
          + (colorA[1] - colorB[1]) ** 2
          + (colorA[2] - colorB[2]) ** 2
       ),
-      chooseContrastingColour: (primaryColour) => Object.values(self.namedColours).find(
+      chooseContrastingColour: (primaryColour) => Object.values(self.neutralColours).find(
          (colour) => (
             self.calcColourDifference(primaryColour, colour)
             >= Math.max(
-               ...Object.values(self.namedColours).map(
+               ...Object.values(self.neutralColours).map(
                   (colour) => self.calcColourDifference(primaryColour, colour)
                )
             )
@@ -94,7 +94,7 @@ const counties = (function () {
                newCanvas.height = Math.round(args?.height);
             }
          }
-         newCanvas.getContext('2d').fillStyle = util.convertToRgb(self.namedColours.cream);
+         newCanvas.getContext('2d').fillStyle = util.convertToRgb(self.neutralColours.cream);
          newCanvas.getContext('2d').fillRect(0, 0, newCanvas.width, newCanvas.height);
          if (args?.isHorizontal) {
             colours?.reduce(
@@ -241,7 +241,7 @@ const counties = (function () {
                ? ''
                : args.colourStyle === 'scoreboard'
                ? self.chooseContrastingColour(scoreboardColour)
-               : args.county?.textColour ?? self.namedColours.cream
+               : args.county?.textColour ?? self.neutralColours.cream
             )
             : ''
          );
@@ -252,7 +252,7 @@ const counties = (function () {
                ? ''
                : args.colourStyle === 'scoreboard'
                ? scoreboardColour
-               : args.county?.backgroundColour ?? self.namedColours.cream
+               : args.county?.backgroundColour ?? self.neutralColours.cream
             )
             : ''
          );
@@ -266,7 +266,7 @@ const counties = (function () {
                : (
                   args.county?.borderColour
                   ?? args.county?.backgroundColour
-                  ?? self.namedColours.cream
+                  ?? self.neutralColours.cream
                )
             )
             : ''
@@ -315,7 +315,7 @@ const counties = (function () {
          ? list
          : Array.isArray(list)
          ? self.findFirstColour(list?.[0])
-         : self.namedColours.cream
+         : self.neutralColours.cream
       ),
       findMaxColourDifference: (colourPairs) => Math.max(
          ...colourPairs.map(
@@ -389,10 +389,10 @@ const counties = (function () {
                : []
             )
          ).flat(),
-         self.namedColours.darkGrey,
-         self.namedColours.lightGrey,
-         self.namedColours.cream,
-         self.namedColours.black
+         self.neutralColours.darkGrey,
+         self.neutralColours.lightGrey,
+         self.neutralColours.cream,
+         self.neutralColours.black
       ].filter(
          (x) => self.isColour(x) || self.isColourList(x)
       ),
@@ -412,7 +412,7 @@ const counties = (function () {
             (colourLevel) => colourLevel + index + 1
          )
       ),
-      namedColours: {
+      neutralColours: {
          black: [0, 0, 0],
          coffee: [50, 40, 20],
          cream: [255, 245, 225],
