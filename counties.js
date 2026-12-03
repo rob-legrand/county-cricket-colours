@@ -29,16 +29,15 @@ const counties = (function () {
          + (colorA[1] - colorB[1]) ** 2
          + (colorA[2] - colorB[2]) ** 2
       ),
-      chooseContrastingColour: (primaryColour) => (
-         self.calcColourDifference(
-            primaryColour,
-            self.namedColours.black
-         ) > self.calcColourDifference(
-            primaryColour,
-            self.namedColours.white
+      chooseContrastingColour: (primaryColour) => Object.values(self.namedColours).find(
+         (colour) => (
+            self.calcColourDifference(primaryColour, colour)
+            >= Math.max(
+               ...Object.values(self.namedColours).map(
+                  (colour) => self.calcColourDifference(primaryColour, colour)
+               )
+            )
          )
-         ? self.namedColours.black
-         : self.namedColours.white
       ),
       chooseContrastingScoreboardColours: (homeColours, awayColourses) => (
          self.findMostDifferentColourPair(
