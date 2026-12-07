@@ -2621,11 +2621,21 @@ const countiesInfo = [
       classLevel: 9,
       country: 'Scotland',
       colours: [
-         {rows: 5, colour: wlnMaroon},
+         {rows: 4, colour: wlnMaroon},
          {rows: 4, colour: wlnGold},
-         {rows: 5, colour: wlnMaroon}
+         {rows: 4, colour: wlnMaroon}
       ],
       alternateColours: [
+         [
+            {rows: 5, colour: wlnMaroon},
+            {rows: 5, colour: wlnGold},
+            {rows: 5, colour: wlnMaroon}
+         ],
+         [
+            {rows: 5, colour: wlnMaroon},
+            {rows: 4, colour: wlnGold},
+            {rows: 5, colour: wlnMaroon}
+         ],
          [
             {rows: 5, colour: wlnMaroon},
             {rows: 1, colour: wlnSilver},
