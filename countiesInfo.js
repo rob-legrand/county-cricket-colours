@@ -66,8 +66,10 @@ const durMaroon = [105, 0, 30];
 const essBlue = [0, 0, 90];
 const essGold = [255, 225, 0];
 const essRed = [195, 0, 0];
+const fifBlack = [0, 0, 0];
 const fifDarkBlue = [0, 0, 150];
 const fifGold = [240, 210, 0];
+const fifGreen = [30, 120, 60];
 const fifLightBlue = [135, 195, 255];
 const flnBlack = [0, 0, 0];
 const flnScarlet = [240, 45, 30];
@@ -2368,13 +2370,27 @@ const countiesInfo = [
       classLevel: 8,
       country: 'Scotland',
       colours: [
-         {rows: 4, colour: fifDarkBlue},
-         {rows: 1, colour: fifGold},
-         {rows: 4, colour: fifLightBlue},
-         {rows: 1, colour: fifGold},
-         {rows: 4, colour: fifDarkBlue}
+         {rows: 4, colour: fifBlack},
+         {rows: 2, colour: fifLightBlue},
+         {rows: 2, colour: fifGreen},
+         {rows: 2, colour: fifLightBlue},
+         {rows: 4, colour: fifBlack}
       ],
       alternateColours: [
+         [
+            {rows: 3, colour: fifBlack},
+            {rows: 2, colour: fifLightBlue},
+            {rows: 2, colour: fifGreen},
+            {rows: 2, colour: fifLightBlue},
+            {rows: 3, colour: fifBlack}
+         ],
+         [
+            {rows: 4, colour: fifDarkBlue},
+            {rows: 1, colour: fifGold},
+            {rows: 4, colour: fifLightBlue},
+            {rows: 1, colour: fifGold},
+            {rows: 4, colour: fifDarkBlue}
+         ],
          [
             {rows: 6, colour: fifGold},
             {rows: 2, colour: [225, 45, 45]},
