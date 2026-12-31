@@ -2402,8 +2402,7 @@ const countiesInfo = [
       borderColour: fifGreen,
       scoreboardColours: [
          fifBlack,
-         fifLightBlue,
-         fifGreen
+         [fifLightBlue, fifGreen]
       ]
    },
    {
