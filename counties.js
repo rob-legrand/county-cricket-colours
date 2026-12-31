@@ -24,10 +24,10 @@ const counties = (function () {
    });
 
    const self = Object.freeze({
-      calcColourDifference: (colorA, colorB) => (
-         (colorA[0] - colorB[0]) ** 2
-         + (colorA[1] - colorB[1]) ** 2
-         + (colorA[2] - colorB[2]) ** 2
+      calcColourDifference: (colourA, colourB) => (
+         (colourA[0] - colourB[0]) ** 2
+         + (colourA[1] - colourB[1]) ** 2
+         + (colourA[2] - colourB[2]) ** 2
       ),
       chooseContrastingColour: (primaryColour) => Object.values(self.neutralColours).find(
          (colour) => (
