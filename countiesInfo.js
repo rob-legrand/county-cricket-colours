@@ -2399,7 +2399,12 @@ const countiesInfo = [
       ],
       textColour: fifLightBlue,
       backgroundColour: fifBlack,
-      borderColour: fifGreen
+      borderColour: fifGreen,
+      scoreboardColours: [
+         fifBlack,
+         fifLightBlue,
+         fifGreen
+      ]
    },
    {
       countyName: 'Ayrshire',
