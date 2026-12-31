@@ -1,7 +1,7 @@
 @charset "UTF-8";
 
 :root {
-   --background-color: light-dark(
+   --background-colour: light-dark(
       rgb(255, 245, 225),
       rgb(50, 40, 20)
    );
@@ -10,7 +10,7 @@
    --serif:
       Georgia, Palatino, "Palatino Linotype", "Book Antiqua", Garamond,
       "Goudy Old Style", Perpetua, Baskerville, Gentium, serif;
-   --text-color: light-dark(
+   --text-colour: light-dark(
       rgb(50, 40, 20),
       rgb(255, 245, 225)
    );
@@ -28,8 +28,8 @@ html {
 
 body {
    align-items: flex-start;
-   background-color: var(--background-color);
-   color: var(--text-color);
+   background-color: var(--background-colour);
+   color: var(--text-colour);
    display: flex;
    flex-direction: row;
    flex-wrap: wrap;
@@ -179,7 +179,7 @@ body {
 
 .options {
    align-items: flex-start;
-   background-color: var(--background-color);
+   background-color: var(--background-colour);
    display: none;
    flex-direction: row;
    flex-wrap: wrap;
