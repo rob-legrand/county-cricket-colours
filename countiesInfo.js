@@ -2497,7 +2497,11 @@ const countiesInfo = [
          ]
       ],
       textColour: ayrYellow,
-      backgroundColour: ayrMaroon
+      backgroundColour: ayrMaroon,
+      scoreboardColours: [
+         ayrMaroon,
+         ayrYellow
+      ]
    },
    {
       countyName: 'Lanarkshire',
